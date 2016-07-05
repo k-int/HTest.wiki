@@ -26,3 +26,10 @@ Example code to put data
 
 https://github.com/NathanNeff/hadoop-examples/blob/master/hbase/groovy/loadRandomData/loadRandomData.groovy
 
+
+Count num rows
+
+    ./hbase org.apache.hadoop.hbase.mapreduce.RowCounter sourceRecord
+
+
+
